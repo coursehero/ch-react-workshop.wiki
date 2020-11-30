@@ -46,5 +46,5 @@ This allows you to use commands such as `yarn run test`. See the scripts section
 
 # Next steps
 * Jest has excellent [documentation](https://jestjs.io/docs/en/getting-started). Read the sections on [matchers](https://jestjs.io/docs/en/using-matchers), [asynchronous code](https://jestjs.io/docs/en/asynchronous) and [mocking](https://jestjs.io/docs/en/mock-functions).
-* Learn about [RTL](./intro/intro-to-rtl.md).
-* Learn about [Cypress](./cypress/cypress.md).
+* Learn about [Testing Library](../Introduction-to-the-Testing-Library).
+* Learn about [Cypress](../Introduction-to-Cypress).
