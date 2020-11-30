@@ -63,10 +63,10 @@ Example: create a constant with CTA text to be shared w/the component and tests.
 ## Types of tests
 One way to classify tests is to follow the famous [Google blog](https://testing.googleblog.com/2010/12/test-sizes.html):
 * Small (AKA unit) tests
-    * [Introduction to Jest](../Introduction-to-Jest)
-    * [Introduction to the Testing Library](../Introduction-to-the-Testing-Library)
+    * [[Introduction to Jest|Introduction-to-Jest]]
+    * [[Introduction to the Testing Library|Introduction-to-the-Testing-Library]]
 * Medium (AKA integration) tests
-    * [Working with Cypress](../Introduction-to-Cypress)
+    * [[Working with Cypress|Introduction-to-Cypress]]
 * Large (AKA E2E) tests
     * zero stubbing/mocking
 
@@ -78,9 +78,9 @@ It’s worth nothing that you may run into cases where you’re wondering whethe
 
 
 # Other related topics
-* [Static analysis](../Static-Analysis)
-* [Accessibility Testing](./cypress/accessibility.md)
+* [[Static analysis|Static-Analysis]]
+* [[Accessibility Testing|Accessibility-Testing]]
 * Snapshot and Visual Snapshot Testing
 * Performance Testing
-* [Test Driven Development](./tdd.md)
+* [[Test Driven Development|Test-Driven-Development]]
 
