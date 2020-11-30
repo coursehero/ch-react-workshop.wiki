@@ -54,7 +54,7 @@ One way to classify tests is to follow the famous [Google blog](https://testing.
     * [Introduction to Jest](../Introduction-to-Jest)
     * [Introduction to the Testing Library](../Introduction-to-the-Testing-Library)
 * Medium (AKA integration) tests
-    * [Working with Cypress](cypress.md)
+    * [Working with Cypress](../Introduction-to-Cypress)
 * Large (AKA E2E) tests
     * zero stubbing/mocking
 
