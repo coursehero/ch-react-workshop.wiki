@@ -78,7 +78,7 @@ It’s worth nothing that you may run into cases where you’re wondering whethe
 
 
 # Other related topics
-* [Static analysis](./static.md)
+* [Static analysis](../Static-Analysis)
 * [Accessibility Testing](./cypress/accessibility.md)
 * Snapshot and Visual Snapshot Testing
 * Performance Testing
