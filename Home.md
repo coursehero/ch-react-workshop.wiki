@@ -26,7 +26,7 @@ There are different schools of thought, for example [Testing pyramid](https://ww
 
  In the beginning we need to focus on the things that provide best return on investment. Here are the steps we will take to add test coverage to our project:
 
- 1. **We will turn on [static analysis](../Static-Analysis)**: ESLint + Prettier + TypeScript
+ 1. **We will turn on [[static analysis|Static-Analysis]]**: ESLint + Prettier + TypeScript
 
 TypeScript does have a steep learning curve but it is well worth it as it will eliminate an entire category of bugs.
 
