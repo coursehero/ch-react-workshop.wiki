@@ -35,7 +35,7 @@ TypeScript does have a steep learning curve but it is well worth it as it will e
  3. **We will write [more tests](../Introduction-to-the-Testing-Library)** using jest and React Testing Library.
 
 
-# Automated Testing
+# Journey through Automated Testing
 * [Testing Principles](../Testing-Principles)
 * [Introduction to Testing](../Introduction-to-Jest)
 * [Introduction to Accessibility](../Accessibility-Testing)
