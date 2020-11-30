@@ -1,16 +1,4 @@
-# Cypress support
-Proper accessibility is essential not only for our users but for SEO as well. Here is how to test violations in a Cypress test (using the built-in [cypress-axe plugin](https://www.npmjs.com/package/cypress-axe)):
-
-```typescript
-    cy.injectAxe()
-    cy.checkA11y(undefined, undefined, utils.terminalLog, true) // drop the last argument if you want the test to fail on failures.
-```
-
-The violations will be shown in the dev console as well as in the terminal logs.
-
-Tip: consider testing the whole page as well as the component where you're doing dynamic changes.
-
-## Testing Library 
+# Testing Library 
 
 There are three variants of the Testing Library that we need to know:
 1. [Dom Testing Library](https://testing-library.com/docs/dom-testing-library/intro)
@@ -34,6 +22,19 @@ If none of the preferred queries works for you, you can still use `data-testid` 
 </details>
 
 Tip: use the [Testing Playground](https://testing-playground.com/) to help debug your HTML for accessibility and to select the best query.
+
+# Cypress support
+Proper accessibility is essential not only for our users but for SEO as well. Here is how to test violations in a Cypress test (using the built-in [cypress-axe plugin](https://www.npmjs.com/package/cypress-axe)):
+
+```typescript
+    cy.injectAxe()
+    cy.checkA11y(undefined, undefined, utils.terminalLog, true) // drop the last argument if you want the test to fail on failures.
+```
+
+The violations will be shown in the dev console as well as in the terminal logs.
+
+Tip: consider testing the whole page as well as the component where you're doing dynamic changes.
+
 
 ## Next steps
 * Learn from [MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility) or [Google](https://developers.google.com/web/fundamentals/accessibility).
