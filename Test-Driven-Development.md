@@ -65,5 +65,5 @@ A super interesting read (though a bit dense) about a study of various developer
 ["Test-Driven Development is Unnecessary!" by Helio Costa](https://medium.com/creditas-tech/test-driven-development-is-unnecessary-62680fa8144e)
 A cautionary tale with some quick hits on how to properly do TDD
 
-["Best Practices"|Testing-Principles]]
+[["Best Practices"|Testing-Principles]]
 Re-read our best practices ;)
