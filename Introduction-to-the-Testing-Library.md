@@ -5,7 +5,8 @@ The [@testing-library](https://www.npmjs.com/org/testing-library) family of pack
 
 --- from https://testing-library.com/docs/ and https://kentcdodds.com/about/
 
-# Flavors
+# Testing Library Frameworks
+The Testing Library comes in many flavors. The following three are relevant for our workshop:
 ## DOM Testing Library
 
 * provides utilities for querying the DOM the same way a user would: `getBy*`, `getAllBy*`, `queryBy*`, `queryAllBy*`, `findBy*`, `findAllBy*`
