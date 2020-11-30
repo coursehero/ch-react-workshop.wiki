@@ -30,16 +30,15 @@ There are different schools of thought, for example [Testing pyramid](https://ww
 
 TypeScript does have a steep learning curve but it is well worth it as it will eliminate an entire category of bugs.
 
- 2. **We will implement an E2E test**. This will cover the most important user flow of your app. In our workshop we will create a [Cypress test](./Introduction-to-Cypress) that visits the frontpage, searches for a document, gets redirected to the Document Landing page and checks out a few related documents.
+ 2. **We will implement an E2E test**. This will cover the most important user flow of your app. In our workshop we will create a [Cypress test](../Introduction-to-Cypress) that visits the frontpage, searches for a document, gets redirected to the Document Landing page and checks out a few related documents.
 
- 3. **We will write a [simple unit test](../Introduction-to-Jest)** using jest.
-
- 4. **We will write [more tests](../Introduction-to-the-Testing-Library)** using jest and React Testing Library.
+ 3. **We will write [more tests](../Introduction-to-the-Testing-Library)** using jest and React Testing Library.
 
 
 # Automated Testing
 * [Testing Principles](../Testing-Principles)
 * [Introduction to Testing](../Introduction-to-Jest)
+* [Introduction to Accessibility](../Accessibility-Testing)
 * [Introduction to Testing Library](../Introduction-to-the-Testing-Library)
 
 
