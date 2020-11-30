@@ -28,7 +28,7 @@ Proper accessibility is essential not only for our users but for SEO as well. He
 
 ```typescript
     cy.injectAxe()
-    cy.checkA11y(undefined, undefined, utils.terminalLog, true) // drop the last argument if you want the test to fail on failures.
+    cy.checkA11y()
 ```
 
 The violations will be shown in the dev console as well as in the terminal logs.
