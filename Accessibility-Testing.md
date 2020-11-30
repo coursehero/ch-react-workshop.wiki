@@ -27,6 +27,7 @@ Tip: use the [Testing Playground](https://testing-playground.com/) to help debug
 Proper accessibility is essential not only for our users but for SEO as well. Here is how to test violations in a Cypress test (using the built-in [cypress-axe plugin](https://www.npmjs.com/package/cypress-axe)):
 
 ```typescript
+    cy.visit(...)
     cy.injectAxe()
     cy.checkA11y()
 ```
