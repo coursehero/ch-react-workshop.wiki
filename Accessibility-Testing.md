@@ -1,0 +1,42 @@
+# Cypress support
+Proper accessibility is essential not only for our users but for SEO as well. Here is how to test violations in a Cypress test (using the built-in [cypress-axe plugin](https://www.npmjs.com/package/cypress-axe)):
+
+```typescript
+    cy.injectAxe()
+    cy.checkA11y(undefined, undefined, utils.terminalLog, true) // drop the last argument if you want the test to fail on failures.
+```
+
+The violations will be shown in the dev console as well as in the terminal logs.
+
+Tip: consider testing the whole page as well as the component where you're doing dynamic changes.
+
+## Testing Library 
+
+There are three variants of the Testing Library that we need to know:
+1. [Dom Testing Library](https://testing-library.com/docs/dom-testing-library/intro)
+1. [React Testing Library (RTL)](https://testing-library.com/docs/react-testing-library/intro)
+1. [Cypress Testing Library](https://testing-library.com/docs/cypress-testing-library/intro)
+
+The Testing Library provides several helpers for querying elements. Learn them all and use in order of [priority](https://testing-library.com/docs/guide-which-query).
+The preferred queries are `getByRole` for small tests and `findByRole` + accessible name for Cypress tests.
+
+<details>
+<summary>Example:</summary>
+
+```javascript
+cy.findByRole('button', {name: /submit/i})
+``` 
+
+"submit" here is the **accessible name**: the name of a user interface element that may be derived from a _visible_ (e.g., the visible text on a button) or _invisible_ (e.g., the text alternative that describes an icon) property of the user interface element. If you'd rather not rely on the visible text (as that may [change](https://kentcdodds.com/blog/making-your-ui-tests-resilient-to-change), you could provide an `aria-label` instead).
+
+If none of the preferred queries works for you, you can still use `data-testid` and `cy.getByTestId()`.
+
+</details>
+
+Tip: use the [Testing Playground](https://testing-playground.com/) to help debug your HTML for accessibility and to select the best query.
+
+## Next steps
+* Learn from [MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility) or [Google](https://developers.google.com/web/fundamentals/accessibility).
+* Test your app using [WebAIM](https://webaim.org/). 
+* Download the [axe browser extension](https://www.deque.com/axe/).
+
