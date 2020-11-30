@@ -124,4 +124,4 @@ test('loads greetings on click', () => {
 * learn [which query to use](https://testing-library.com/docs/guide-which-query)
 * learn about [accessibility](cypress/accessibility.md)
 * avoid the [most common mistakes with RTL](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library)
-* read our [comprehensive guide to mocking](mocking)
+* read our [[comprehensive guide to mocking|Comprehensive-guide-to-mocking]]
