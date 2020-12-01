@@ -44,7 +44,7 @@ This allows you to use commands such as `yarn run test`. See the scripts section
 [package.json](https://docs.npmjs.com/creating-a-package-json-file).
 
 
-# Other Related Topics
+# Other related topics
 * Jest has excellent [documentation](https://jestjs.io/docs/en/getting-started). Read the sections on [matchers](https://jestjs.io/docs/en/using-matchers), [asynchronous code](https://jestjs.io/docs/en/asynchronous) and [mocking](https://jestjs.io/docs/en/mock-functions).
 
 # Next steps
