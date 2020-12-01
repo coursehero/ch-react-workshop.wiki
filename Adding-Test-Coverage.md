@@ -23,7 +23,9 @@ The Cypress Electron app should open up with the official list of examples. Feel
 
 Next, open `cypress/support/commands.js` and add the following line:
 
-`import '@testing-library/cypress/add-commands';`
+```typescript
+import '@testing-library/cypress/add-commands';
+```
 
 Finally, open `js/doc-landing/tsconfig.json` and add this line to `compilerOptions`:
 
