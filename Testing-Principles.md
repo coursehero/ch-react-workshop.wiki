@@ -1,3 +1,6 @@
+<table>
+<tr><td>
+
   * [Why bother writing tests?](#why-bother-writing-tests-)
   * [Testing Principles](#testing-principles)
   * [Checklists](#checklists)
@@ -9,7 +12,8 @@
   * [Types of tests](#types-of-tests)
 - [Other related topics](#other-related-topics)
 
-***
+</td></tr></table>
+
 
 ## Why bother writing tests?
 * If you don't write tests someone will eventually write code that **breaks your feature**. That someone could be you.
