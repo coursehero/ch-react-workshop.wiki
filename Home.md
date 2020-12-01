@@ -16,7 +16,7 @@ For our workshop we have implemented a simplified version of our document librar
 
 From a technical standpoint this website is a mix of legacy and modern technologies, resembling the non-ideal situation of most codebases that have been around for a while. On the backend we have a Python/Flask server responsible for the few endpoints our frontend needs (`/search` and `/docInfo`). The only page that the backend renders is the _FrontPage_ with the search box that uses a mix of static HTML and jQuery. The frontend uses React and TypeScript. The only page we have implemented for this workshop is the _DocumentLanding_ page responsible for rendering a blurred document and navigating users to a paid section.
 
-The goal for this workshop is to take this legacy website that often breaks in production and to add tests to it.
+Your goal for this workshop is to take this legacy website that often breaks in production and to add tests to it.
 
 ## How are we going to do it?
 
