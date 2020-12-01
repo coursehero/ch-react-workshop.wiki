@@ -45,5 +45,5 @@ TypeScript does have a steep learning curve but it is well worth it as it will e
 
 # Next Steps
 1. Add a comprehensive test coverage for the CH App.
-1. Master the [[TypeScript|(https://www.typescriptlang.org/) language.
-1. Take the [[https://testingjavascript.com/]] class for a deeper dive into the world of automated testing!
+1. Master the [TypeScript](https://www.typescriptlang.org/) language.
+1. Take the [Testing JavaScript](https://testingjavascript.com/) class for a deeper dive into the world of automated testing!
