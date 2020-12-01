@@ -159,6 +159,7 @@ const $cyElement = cy.get('.element') // what is wrong with this line? (answer s
 * Web Security (**highly recommended**): https://docs.cypress.io/guides/guides/web-security.html
 * Best Practices (**REQUIRED**): https://docs.cypress.io/guides/references/best-practices.html
 * Example application: https://www.cypress.io/blog/2020/06/11/introducing-the-cypress-real-world-app/
+* Unit testing with Cypress: https://github.com/bahmutov/cypress-react-unit-test
 
 
 ## Suggested extensions for VS code
