@@ -43,3 +43,5 @@ TypeScript does have a steep learning curve but it is well worth it as it will e
 * [[Guide to Mocking|Comprehensive-guide-to-mocking]]
 * [[Test Driven Development|Test-Driven-Development]]
 
+# Next Steps
+* Take the [[https://testingjavascript.com/]] class for a deeper dive into the world of automated testing!
