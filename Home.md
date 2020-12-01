@@ -41,9 +41,19 @@ Your goal for this workshop is to take this legacy website that often breaks in 
 
 ## How are we going to do it?
 
-Recommended reading: [Adding Testing to an Existing Project](https://kentcdodds.com/blog/how-to-add-testing-to-an-existing-project). 
+<details>
+<summary>
+There are different schools of thought. Recommended reading.
+</summary>
 
-There are different schools of thought, for example [Testing pyramid](https://www.browserstack.com/guide/testing-pyramid-for-test-automation) and the [Testing trophy](https://kentcdodds.com/blog/write-tests).
+<table><tr><td>
+
+* [Testing pyramid](https://www.browserstack.com/guide/testing-pyramid-for-test-automation)
+* [Testing trophy](https://kentcdodds.com/blog/write-tests).
+* [Adding Testing to an Existing Project](https://kentcdodds.com/blog/how-to-add-testing-to-an-existing-project). 
+
+</td></tr></table>
+</details>
 
 <details>
 <summary>
