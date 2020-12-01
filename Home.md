@@ -8,15 +8,36 @@ For [Cypress](https://www.cypress.io/), knowledge of [jQuery](https://jquery.com
 
 # Introduction
 
-## What is Course Hero?
-[Course Hero](http://coursehero.com) (CH) is a crowdsourced learning platform that contains class notes, study guides, practice problems, user submitted questions with answers from our tutors and original materials uploaded by educators. Users can either buy a subscription or upload their original documents to receive unlocks that can be used to download full CH documents. 
+<details>
+<summary>What is Course Hero?</summary>
 
-## CH App
-For our workshop we have implemented a simplified version of our document library that contains several fake documents. The front page features a search box with an autocomplete dropdown that lets you select a document and redirects to a page we call a Document Landing. On this page you can see information about document you found such as the school and course it belongs to on the top, a list of related documents on the left and a partially shown document in the middle of the page - if you want to unlock the full version, you will have to sign up for our service.
+<table><tr><td>
+
+[Course Hero](http://coursehero.com) (CH) is a crowdsourced learning platform that contains class notes, study guides, practice problems, user submitted questions with answers from our tutors and original materials uploaded by educators. Users can either buy a subscription or upload their original documents to receive unlocks that can be used to download full CH documents. 
+</td></tr></table>
+</details>
+
+<details>
+<summary>CH App</summary>
+<table><tr><td>
+ For our workshop we have implemented a simplified version of our document library that contains several fake documents. The front page features a search box with an autocomplete dropdown that lets you select a document and redirects to a page we call a Document Landing. On this page you can see information about document you found such as the school and course it belongs to on the top, a list of related documents on the left and a partially shown document in the middle of the page - if you want to unlock the full version, you will have to sign up for our service.
+</td></tr>
+<tr><td>
+</td></tr>
+<tr><td>
 
 From a technical standpoint this website is a mix of legacy and modern technologies, resembling the non-ideal situation of most codebases that have been around for a while. On the backend we have a Python/Flask server responsible for the few endpoints our frontend needs (`/search` and `/docInfo`). The only page that the backend renders is the _FrontPage_ with the search box that uses a mix of static HTML and jQuery. The frontend uses React and TypeScript. The only page we have implemented for this workshop is the _DocumentLanding_ page responsible for rendering a blurred document and navigating users to a paid section.
+</td></tr></table>
+</details>
+
+<details>
+<summary>Learning outcomes</summary>
+<table><tr><td>
 
 Your goal for this workshop is to take this legacy website that often breaks in production and to add tests to it.
+</td></tr></table>
+
+</details>
 
 ## How are we going to do it?
 
