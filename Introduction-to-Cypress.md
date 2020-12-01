@@ -127,7 +127,7 @@ If you've ever developed an experience where a user has to enter in multiple pag
 
 Anything you can access from the console is also accessible from Cypress: elements, console resources, Chrome extensions etc. For more advanced usage read the [Stop using page objects](https://www.cypress.io/blog/2019/01/03/stop-using-page-objects-and-start-using-app-actions/) blog post.
 
-# Next steps
+# Other related topics
 
 ## Test yourself
 ```javascript
@@ -149,3 +149,7 @@ const $cyElement = cy.get('.element') // what is wrong with this line? (answer s
 ## Suggested extensions for VS code
 * https://marketplace.visualstudio.com/items?itemName=andrew-codes.cypress-snippets
 * https://marketplace.visualstudio.com/items?itemName=tnrich.vscode-extension-open-cypress
+
+# Next steps
+* [[Introduction to Accessibility|Accessibility-Testing]]
+* [[Guide to Mocking|Comprehensive-guide-to-mocking]]
