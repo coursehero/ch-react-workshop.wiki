@@ -61,6 +61,7 @@ TypeScript does have a steep learning curve but it is well worth it as it will e
 * [[Introduction to Testing|Introduction-to-Jest]]
 * [[Introduction to Accessibility|Accessibility-Testing]]
 * [[Introduction to Testing Library|Introduction-to-the-Testing-Library]]
+* [[Introduction to Cypress|Introduction-to-Cypress]]
 * [[Guide to Mocking|Comprehensive-guide-to-mocking]]
 * [[Test Driven Development|Test-Driven-Development]]
 
