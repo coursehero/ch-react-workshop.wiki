@@ -63,15 +63,15 @@ TypeScript does have a steep learning curve but it is well worth it as it will e
 </details>
 
 # Journey through Automated Testing
-* [[Testing Principles|Testing-Principles]]
-* [[Introduction to Testing|Introduction-to-Jest]]
-* [[Introduction to Accessibility|Accessibility-Testing]]
-* [[Introduction to Testing Library|Introduction-to-the-Testing-Library]]
-* [[Introduction to Cypress|Introduction-to-Cypress]]
-* [[Guide to Mocking|Comprehensive-guide-to-mocking]]
-* [[Test Driven Development|Test-Driven-Development]]
+1. [[Testing Principles|Testing-Principles]]
+1. [[Introduction to Testing|Introduction-to-Jest]]
+1. [[Introduction to Accessibility|Accessibility-Testing]]
+1. [[Introduction to Testing Library|Introduction-to-the-Testing-Library]]
+1. [[Introduction to Cypress|Introduction-to-Cypress]]
+1. [[Guide to Mocking|Comprehensive-guide-to-mocking]]
+1. [[Test Driven Development|Test-Driven-Development]]
 
 # Next Steps
-1. Add a comprehensive test coverage for the CH App.
-1. Master the [TypeScript](https://www.typescriptlang.org/) language.
-1. Take the [Testing JavaScript](https://testingjavascript.com/) class for a deeper dive into the world of automated testing!
+* Add a comprehensive test coverage for the CH App.
+* Master the [TypeScript](https://www.typescriptlang.org/) language.
+* Take the [Testing JavaScript](https://testingjavascript.com/) class for a deeper dive into the world of automated testing!
