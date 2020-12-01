@@ -9,10 +9,7 @@
   * [Testing a component with Jest and React Testing Library](#testing-a-component-with-jest-and-react-testing-library)
   * [Benefits](#benefits)
   * [In summary](#in-summary)
-  * [Extras](#extras)
-  * [Folder structure](#folder-structure)
-  * [API](#api)
-- [Next steps](#next-steps)
+  * [Next steps](#next-steps)
 
 </td></tr></table>
 
@@ -216,7 +213,8 @@ The process for both mocking network requests on the client and writing tests po
 
 * If you want to test your components with Jest/RTL, just write your tests! If your Initial Request Handlers cover the cases you care about, there’s nothing else for you to do! But if you need to get specific, you can always define your own Runtime Request Handlers on a per-test-case basis.
 
-# Next steps
+
+## Next steps
 1. [[Test Driven Development|Test-Driven-Development]]
 1. [[Introduction to Testing Library|Introduction-to-the-Testing-Library]]
 1. [[Testing Principles|Testing-Principles]]
