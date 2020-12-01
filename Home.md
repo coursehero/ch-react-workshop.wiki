@@ -45,7 +45,12 @@ Recommended reading: [Adding Testing to an Existing Project](https://kentcdodds.
 
 There are different schools of thought, for example [Testing pyramid](https://www.browserstack.com/guide/testing-pyramid-for-test-automation) and the [Testing trophy](https://kentcdodds.com/blog/write-tests).
 
- In the beginning we need to focus on the things that provide best return on investment. Here are the steps we will take to add test coverage to our project:
+<details>
+<summary>
+Let's focus on the things that provide best return on investment. Here are the steps we will take to add test coverage to our project.
+</summary>
+
+<table><tr><td>
 
  1. **We will turn on [[static analysis|Static-Analysis]]**: ESLint + Prettier + TypeScript
 
@@ -54,7 +59,8 @@ TypeScript does have a steep learning curve but it is well worth it as it will e
  2. **We will implement an E2E test**. This will cover the most important user flow of your app. In our workshop we will create a [[Cypress test|Introduction-to-Cypress]] that visits the frontpage, searches for a document, gets redirected to the Document Landing page and checks out a few related documents.
 
  3. **We will write [[more tests|Introduction-to-the-Testing-Library]]** using jest and React Testing Library.
-
+</td></tr></table>
+</details>
 
 # Journey through Automated Testing
 * [[Testing Principles|Testing-Principles]]
