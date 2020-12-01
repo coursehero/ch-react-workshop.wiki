@@ -6,6 +6,6 @@
 
 [testingjavascript.com](https://testingjavascript.com/)
 
-[testing-library.com/](https://testing-library.com/)
+[testing-library.com](https://testing-library.com/)
 
-[www.cypress.io/](https://www.cypress.io/)
+[www.cypress.io](https://www.cypress.io/)
