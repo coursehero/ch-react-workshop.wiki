@@ -1,1 +1,1 @@
-![](https://www.coursehero.com/assets/img/ch_blue_logo.svg)
+[![](https://www.coursehero.com/assets/img/ch_blue_logo.svg)](http://coursehero.com)
