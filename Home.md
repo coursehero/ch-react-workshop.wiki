@@ -86,6 +86,6 @@ Additionally, we will consider other topics such as accessibility, mocking, test
 1. [[Test Driven Development|Test-Driven-Development]]
 
 # Next Steps
-* Add a comprehensive test coverage for the CH App.
+* Add a [[comprehensive test coverage|Adding-Test-Coverage]] for the CH App.
 * Master the [TypeScript](https://www.typescriptlang.org/) language.
 * Take the [Testing JavaScript](https://testingjavascript.com/) class for a deeper dive into the world of automated testing!
