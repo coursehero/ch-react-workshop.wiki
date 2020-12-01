@@ -344,3 +344,8 @@ expert/test-utils/
 ## API
 
 Internally, our wrappers around `msw` sit in the global `utils` module in the monolith, here’s a [link](https://git.coursehero.com/coursehero/coursehero/-/tree/master/js/src/utils/test-utils/msw). Take a look at the library’s [documentation](https://mswjs.io/docs/getting-started/mocks/rest-api) and API (it’s small) where you can find recipes and other specifics.
+
+# Next steps
+1. [[Test Driven Development|Test-Driven-Development]]
+1. [[Introduction to Testing Library|Introduction-to-the-Testing-Library]]
+1. [[Testing Principles|Testing-Principles]]
