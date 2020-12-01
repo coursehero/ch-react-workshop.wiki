@@ -1,3 +1,18 @@
+<table><tr><td>
+
+- [Installation](#installation)
+- [First test](#first-test)
+- [First real test](#first-real-test)
+- [Visiting a URL](#visiting-a-url)
+- [Locating elements](#locating-elements)
+- [Cypress Driven Development](#cypress-driven-development)
+- [Other related topics](#other-related-topics)
+  * [Test yourself](#test-yourself)
+  * [Recommended reading](#recommended-reading)
+  * [Suggested extensions for VS code](#suggested-extensions-for-vs-code)
+- [Next steps](#next-steps)
+
+</td></tr></table>
 
 [Cypress](https://cypress.io) is a tool for testing anything that runs in the browser. At Course Hero we use it mainly to write medium tests.
 
