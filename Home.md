@@ -66,9 +66,13 @@ Let's focus on the things that provide best return on investment. Here are the s
 
 TypeScript does have a steep learning curve but it is well worth it as it will eliminate an entire category of bugs.
 
- 2. **We will implement an E2E test**. This will cover the most important user flow of your app. In our workshop we will create a [[Cypress test|Introduction-to-Cypress]] that visits the frontpage, searches for a document, gets redirected to the Document Landing page and checks out a few related documents.
+ 2. **We will implement an E2E test**. 
+
+This will cover the most important user flow of your app. In our workshop we will create a [[Cypress test|Introduction-to-Cypress]] that visits the frontpage, searches for a document, gets redirected to the _Document Landing_ page and checks out a few related documents.
 
  3. **We will write [[more tests|Introduction-to-the-Testing-Library]]** using jest and React Testing Library.
+
+Additionally, we will consider other topics such as accessibility, mocking, test driven development and so on.
 </td></tr></table>
 </details>
 
