@@ -2,6 +2,10 @@
 
 [reactathon.com](https://www.reactathon.com/)
 
+[typescriptlang.org](https://www.typescriptlang.org/)
+
 [testingjavascript.com](https://testingjavascript.com/)
 
-[typescriptlang.org](https://www.typescriptlang.org/)
+[testing-library.com/](https://testing-library.com/)
+
+[www.cypress.io/](https://www.cypress.io/)
