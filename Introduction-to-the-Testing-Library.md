@@ -118,10 +118,14 @@ test('loads greetings on click', () => {
 })
 ```
 
-## Next steps
+# Other related topics
 * learn the differences between the [DOM](https://testing-library.com/docs/dom-testing-library/intro), [React](https://testing-library.com/docs/react-testing-library/intro) and [Cypress Testing Library](https://testing-library.com/docs/cypress-testing-library/intro)
 * see a more complete [example from the RTL documentation](https://testing-library.com/docs/react-testing-library/example-intro)
 * learn [which query to use](https://testing-library.com/docs/guide-which-query)
-* learn about [accessibility](cypress/accessibility.md)
 * avoid the [most common mistakes with RTL](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library)
-* read our [[comprehensive guide to mocking|Comprehensive-guide-to-mocking]]
+
+## Next steps
+* [[Introduction to Accessibility|Accessibility-Testing]]
+* [[Introduction to Cypress|Introduction-to-Cypress]]
+* [[Guide to Mocking|Comprehensive-guide-to-mocking]]
+* [[Test Driven Development|Test-Driven-Development]]
