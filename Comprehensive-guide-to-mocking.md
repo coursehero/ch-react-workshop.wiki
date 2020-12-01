@@ -1,3 +1,20 @@
+<table>
+<tr><td>
+
+  * [Motivation](#motivation)
+  * [Goals](#goals)
+  * [Enter Mock Service Worker](#enter-mock-service-worker)
+  * [Mocking an endpoint for development](#mocking-an-endpoint-for-development)
+  * [Request Handlers](#request-handlers)
+  * [Testing a component with Jest and React Testing Library](#testing-a-component-with-jest-and-react-testing-library)
+  * [Benefits](#benefits)
+  * [In summary](#in-summary)
+  * [Extras](#extras)
+  * [Folder structure](#folder-structure)
+  * [API](#api)
+- [Next steps](#next-steps)
+
+</td></tr></table>
 
 ## Motivation
 
