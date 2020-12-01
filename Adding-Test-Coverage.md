@@ -15,7 +15,7 @@ Tip: We recommend installing specific versions to make sure CI doesn't break whe
 
 `cd js/doc-landing`
 
-`yarn add -D cypress@6.0.1 @testing-library/cypress@7.0.2 cypress-axe@0.12.0`
+`npm install -D cypress@6.0.1 @testing-library/cypress@7.0.2 cypress-axe@0.12.0`
 
 `npx cypress open`
 
