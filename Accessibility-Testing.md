@@ -36,9 +36,13 @@ The violations will be shown in the dev console as well as in the terminal logs.
 
 Tip: consider testing the whole page as well as the component where you're doing dynamic changes.
 
+# Other related topics
 
-## Next steps
 * Learn from [MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility) or [Google](https://developers.google.com/web/fundamentals/accessibility).
 * Test your app using [WebAIM](https://webaim.org/). 
 * Download the [axe browser extension](https://www.deque.com/axe/).
 
+# Next steps
+* [[Introduction to Testing Library|Introduction-to-the-Testing-Library]]
+* [[Introduction to Cypress|Introduction-to-Cypress]]
+* [[Guide to Mocking|Comprehensive-guide-to-mocking]]
