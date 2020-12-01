@@ -1,3 +1,19 @@
+<table><tr><td>
+
+- [What is the Testing Library](#what-is-the-testing-library)
+- [Testing Library Frameworks](#testing-library-frameworks)
+  * [DOM Testing Library](#dom-testing-library)
+  * [React Testing Library](#react-testing-library)
+  * [Cypress Testing Library](#cypress-testing-library)
+- [Simple React component](#simple-react-component)
+- [Thinking about testing](#thinking-about-testing)
+  * [A simple small or unit test using RTL](#a-simple-small-or-unit-test-using-rtl)
+- [Mocking API requests](#mocking-api-requests)
+- [Other related topics](#other-related-topics)
+  * [Next steps](#next-steps)
+
+</td></tr></table>
+
 # What is the Testing Library
 The [@testing-library](https://www.npmjs.com/org/testing-library) family of packages helps you test UI components in a _user-centric way_.
 
