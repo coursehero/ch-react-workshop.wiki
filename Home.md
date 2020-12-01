@@ -44,6 +44,6 @@ TypeScript does have a steep learning curve but it is well worth it as it will e
 * [[Test Driven Development|Test-Driven-Development]]
 
 # Next Steps
-* Add a comprehensive test coverage for the CH App.
-* Master the [[TypeScript|(https://www.typescriptlang.org/) language.
-* Take the [[https://testingjavascript.com/]] class for a deeper dive into the world of automated testing!
+1. Add a comprehensive test coverage for the CH App.
+1. Master the [[TypeScript|(https://www.typescriptlang.org/) language.
+1. Take the [[https://testingjavascript.com/]] class for a deeper dive into the world of automated testing!
