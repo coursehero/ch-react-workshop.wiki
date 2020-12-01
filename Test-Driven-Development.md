@@ -52,7 +52,7 @@ Baby steps, small bites, and more confidence that you're building software that 
 * Hard to apply to existing legacy code
 
 
-## Further Reading
+# Other related topics
 
 For more information about TDD, its pros and cons, here are some articles (with many points reflected above)
 
@@ -65,5 +65,7 @@ A super interesting read (though a bit dense) about a study of various developer
 ["Test-Driven Development is Unnecessary!" by Helio Costa](https://medium.com/creditas-tech/test-driven-development-is-unnecessary-62680fa8144e)
 A cautionary tale with some quick hits on how to properly do TDD
 
+
+# Next steps
 [["Best Practices"|Testing-Principles]]
 Re-read our best practices ;)
