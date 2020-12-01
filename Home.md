@@ -49,8 +49,8 @@ There are different schools of thought. Recommended reading.
 <table><tr><td>
 
 * [Testing pyramid](https://www.browserstack.com/guide/testing-pyramid-for-test-automation)
-* [Testing trophy](https://kentcdodds.com/blog/write-tests).
-* [Adding Testing to an Existing Project](https://kentcdodds.com/blog/how-to-add-testing-to-an-existing-project). 
+* [Testing trophy](https://kentcdodds.com/blog/write-tests)
+* [Adding Testing to an Existing Project](https://kentcdodds.com/blog/how-to-add-testing-to-an-existing-project)
 
 </td></tr></table>
 </details>
