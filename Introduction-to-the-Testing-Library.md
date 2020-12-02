@@ -65,7 +65,10 @@ export {FavoriteNumber}
 
 Here is what it would render:
 ```html
-  <div><label for="favorite-number">Favorite Number</label><input id="favorite-number" type="number" value="0"></div>
+  <div>
+    <label for="favorite-number">Favorite Number</label>
+    <input id="favorite-number" type="number" value="0">
+  </div>
 ```
 
 # Thinking about testing
