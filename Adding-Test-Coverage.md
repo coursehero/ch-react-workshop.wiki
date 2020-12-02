@@ -31,6 +31,13 @@ Finally, open `js/doc-landing/tsconfig.json` and add this line to `compilerOptio
 
 `    "types": ["cypress", "@testing-library/cypress"]`
 
+Then, in the same file make sure you have this configured
+```
+  "include": [
+    "src",
+    "**/*.ts"
+  ]
+```
 Now you're ready to write some tests!
 
 # Next steps
