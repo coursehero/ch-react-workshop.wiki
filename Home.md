@@ -34,7 +34,7 @@ From a technical standpoint this website is a mix of legacy and modern technolog
 <summary>Learning outcomes</summary>
 <table><tr><td>
 
-Your goal for this workshop is to take this legacy website that often breaks in production and to add tests to it.
+Our goal for this workshop is to take this legacy website that often breaks in production and to add tests to it.
 </td></tr></table>
 
 </details>
