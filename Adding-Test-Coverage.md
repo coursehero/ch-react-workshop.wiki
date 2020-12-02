@@ -40,6 +40,20 @@ Then, in the same file make sure you have this configured
     "**/*.ts"
   ]
 ```
+
+Finally, paste the following content into `cypress.json`:
+```json
+{
+  "baseUrl": "http://localhost:5005",
+  "backendBaseUrl": "http://localhost:3000",
+  "chromeWebSecurity": false
+}
+```
+<table><tr><td>
+
+🗒️ Note: these settings are NOT recommended for production applications. We are enabling [[CORS|https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS]] requests on localhost _only_ so that we can pass requests between apps running on different ports. 
+</td></tr></table>
+
 Now you're ready to write some tests!
 
 # Next steps
