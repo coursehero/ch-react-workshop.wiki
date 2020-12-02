@@ -1,3 +1,12 @@
+<table><tr><td>
+
+- [Preparation](#preparation)
+- [Installing dependencies](#installing-dependencies)
+- [Configuration](#configuration)
+- [Sample data for mocking](#sample-data-for-mocking)
+- [Next steps](#next-steps)
+</td></tr></table>
+
 # Preparation
 
 Clone the git repo https://github.com/coursehero/ch-react-workshop and follow the instructions in README.
@@ -9,20 +18,21 @@ In your terminal window start the Python server with `./server.sh`. Open another
 If everything is set up correctly, a browser window should open up with a _Document Landing_ page (http://localhost:3000/APP).
 # Installing dependencies
 
-Let's install Cypress, Cypress Testing Library and aXe.
+Let's install Cypress, Cypress Testing Library and aXe:
+
+```shell
+cd js/doc-landing
+npm install -D cypress@6.0.1 @testing-library/cypress@7.0.2 cypress-axe@0.12.0
+npx cypress open
+```
 
 <table><tr><td>
 💡 Tip: We recommend installing specific versions to make sure CI doesn't break when package maintainers release new and incompatible versions.
 </td></tr></table>
 
-`cd js/doc-landing`
-
-`npm install -D cypress@6.0.1 @testing-library/cypress@7.0.2 cypress-axe@0.12.0`
-
-`npx cypress open`
-
 The Cypress Electron app should open up with the official list of examples. Feel free to run and study them on your own.
 
+# Configuration
 Next, open `cypress/support/commands.js` and add the following line:
 
 ```typescript
