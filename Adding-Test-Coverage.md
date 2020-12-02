@@ -11,7 +11,9 @@ If everything is set up correctly, a browser window should open up with a _Docum
 
 Let's install Cypress, Cypress Testing Library and aXe.
 
-Tip: We recommend installing specific versions to make sure CI doesn't break when package maintainers release new and incompatible versions.
+<table><tr><td>
+💡 Tip: We recommend installing specific versions to make sure CI doesn't break when package maintainers release new and incompatible versions.
+</td></tr></table>
 
 `cd js/doc-landing`
 
