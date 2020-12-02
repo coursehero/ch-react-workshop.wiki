@@ -18,7 +18,7 @@ You could say that TDD is the formalization of the project/product specification
 
 There are many excellent tutorials and examples and step by step guides out there in teh interwebz - leverage these and learn! In short, though, you need to start with a solid, good-quality set of specifications and product requirements which can function both as user acceptance criteria and feed into the test cases for TDD. You can develop these with your Product team/leadership, or you can take some higher level requirements from Product and work with your teammates through "Story Mapping" to define the nitty-gritty cases.
 
-(See Story Mapping for more info on how to create good, quality test cases from user stories.)
+(See [[Story Mapping|https://plan.io/blog/user-story-mapping/]] for more info on how to create good, quality test cases from user stories.)
 
 Once you have your test cases in total, you would determine how you'd implement them as your automated test suite. Some might be small or unit tests, some might be medium or even large tests. Some might be performance or scale/load tests. Ideally, it would be a cross section of types of tests, to help flesh out the entirety of the product requirements.
 
@@ -56,14 +56,11 @@ Baby steps, small bites, and more confidence that you're building software that 
 
 For more information about TDD, its pros and cons, here are some articles (with many points reflected above)
 
-[Guru 99 TDD Explanation & Tutorial by Kanchan Kulkarni](https://www.guru99.com/test-driven-development.html)
-Really useful example code snippets here with the tutorial!
+* [Guru 99 TDD Explanation & Tutorial by Kanchan Kulkarni](https://www.guru99.com/test-driven-development.html): Really useful example code snippets here with the tutorial!
 
-[Developers’ Initial Perceptions on TDD Practice: A Thematic Analysis with Distinct Domains and Languages, by Joelma Choma, Eduardo M. Guirra, & Tiago Silva da Silva](https://link.springer.com/chapter/10.1007/978-3-319-91602-6_5)
-A super interesting read (though a bit dense) about a study of various developers and their first encounters with TDD - HIGHLY recommended read, especially for the quoted reactions from the developers!
+* [Developers’ Initial Perceptions on TDD Practice: A Thematic Analysis with Distinct Domains and Languages, by Joelma Choma, Eduardo M. Guirra, & Tiago Silva da Silva](https://link.springer.com/chapter/10.1007/978-3-319-91602-6_5): A super interesting read (though a bit dense) about a study of various developers and their first encounters with TDD - HIGHLY recommended read, especially for the quoted reactions from the developers!
 
-["Test-Driven Development is Unnecessary!" by Helio Costa](https://medium.com/creditas-tech/test-driven-development-is-unnecessary-62680fa8144e)
-A cautionary tale with some quick hits on how to properly do TDD
+* ["Test-Driven Development is Unnecessary!" by Helio Costa](https://medium.com/creditas-tech/test-driven-development-is-unnecessary-62680fa8144e): A cautionary tale with some quick hits on how to properly do TDD
 
 
 # Next steps
