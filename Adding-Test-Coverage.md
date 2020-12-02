@@ -27,7 +27,7 @@ npx cypress open
 ```
 
 <table><tr><td>
-💡 Tip: We recommend installing specific versions to make sure CI doesn't break when package maintainers release new and incompatible versions.
+💡 Tip: We recommend installing specific versions to make sure your CI doesn't break when package maintainers release new and incompatible versions.
 </td></tr></table>
 
 The Cypress Electron app should open up with the official list of examples. Feel free to run and study them on your own.
