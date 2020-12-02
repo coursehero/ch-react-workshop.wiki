@@ -22,7 +22,7 @@ There are many excellent tutorials and examples and step by step guides out ther
 
 Once you have your test cases in total, you would determine how you'd implement them as your automated test suite. Some might be small or unit tests, some might be medium or even large tests. Some might be performance or scale/load tests. Ideally, it would be a cross section of types of tests, to help flesh out the entirety of the product requirements.
 
-Succinctly, how you TDD is "Red, Green, Refactor". For each failing (red) test, you'd make some small code change in order to try to meet its requirement. Once passing (green), you can take a moment to refactor the changes you made to get to green. Then, take another failing (red) test, and repeat the process until everything is green!
+Succinctly, how you TDD is "Red, Green, Refactor". For each failing (🔴 red) test, you'd make some small code change in order to try to meet its requirement. Once passing (💚 green), you can take a moment to refactor the changes you made to get to green. Then, take another failing (red) test, and repeat the process until everything is green!
 
 Baby steps, small bites, and more confidence that you're building software that complies with the requirements!
 
