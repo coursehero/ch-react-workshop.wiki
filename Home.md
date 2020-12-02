@@ -1,6 +1,6 @@
-Help! Our website broke again!
-
-Come learn about adding test coverage to legacy and modern websites!
+🔥 Oh no! Our website broke again! 🔥
+ 
+Going forward, we need more confidence when deploying new versions of our software. Come to our workshop to learn how we added test coverage to the legacy as well as modern parts of our website.
 
 # Prerequisites
 [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5), modern [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript). No experience with testing required. Knowledge of [TypeScript](https://www.typescriptlang.org/) welcome but optional.
