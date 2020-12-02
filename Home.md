@@ -39,7 +39,7 @@ Your goal for this workshop is to take this legacy website that often breaks in 
 
 </details>
 
-## How are we going to do it?
+# How are we going to do it?
 
 <details>
 <summary>
