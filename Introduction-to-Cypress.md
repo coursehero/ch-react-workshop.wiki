@@ -47,7 +47,7 @@ describe('My Second Test', () => {
 
 # Visiting a URL
 
-To avoid hardcoding the URL we have configured the default baseUrl in [cypress.json]. Therefore you can replace `cy.visit('https://coursehero.com')` with just `cy.visit('/')`. This allows us to dynamically point to any other location (e.g. your actual website).
+To avoid hardcoding the URL we have configured the default baseUrl in cypress.json. Therefore you can replace `cy.visit('https://coursehero.com')` with just `cy.visit('/')`. This allows us to dynamically point to any other location (e.g. your actual website).
 
 `cy.visit()` supports an additional argument `headers`. 
 
@@ -56,7 +56,6 @@ To avoid hardcoding the URL we have configured the default baseUrl in [cypress.j
 
 ```javascript
 const headers = { 
-    'CH-Force-Bucket-awesome-ab-test': '2', // force a bucket
     "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1", // iPhone
 }
 ...
@@ -109,7 +108,9 @@ cy.get('form').contains(/enter your question/i).click()
 
 </details>
 
-Tip: to make sure your tests are resilient (a simple change to text should not break your test) and [accessible](accessibility.md) consider using the built-in [Cypress Testing Library](https://testing-library.com/docs/cypress-testing-library/intro) plugin. 
+<table><tr><td>
+:bulb: Tip: to make sure your tests are resilient (a simple change to text should not break your test) and [[accessible|Accessibility-Testing]] consider using the built-in [[Cypress Testing Library|https://testing-library.com/docs/cypress-testing-library/intro]] plugin. 
+</td></tr></table>
 
 <details>
 <summary>Examples:</summary>
@@ -136,11 +137,11 @@ cy.findByRole('dialog').within(() => {
 
 # Cypress Driven Development
 
-Cypress allows you to get to a specific state really **quickly** and **repetitively**. This pairs really nicely with the Cypress version of _test-driven development_.  
+Cypress allows you to get to a specific state really **quickly** and **repetitively**. This pairs really nicely with the Cypress version of [[Test Driven Development|Test-Driven-Development]].  
 
 If you've ever developed an experience where a user has to enter in multiple pages of forms and then you get to the success page, developing the success page is a total nightmare because you have to type in all those form inputs. Now you can just use Cypress to type in all type in those form inputs automatically for you, so you can get to that last page quickly.
 
-Anything you can access from the console is also accessible from Cypress: elements, console resources, Chrome extensions etc. For more advanced usage read the [Stop using page objects](https://www.cypress.io/blog/2019/01/03/stop-using-page-objects-and-start-using-app-actions/) blog post.
+Anything you can access from the console is also accessible from Cypress: elements, console resources, Chrome extensions etc. For more advanced usage (or if you have previously used [[Selenium|https://www.selenium.dev/]] read the [Stop using page objects](https://www.cypress.io/blog/2019/01/03/stop-using-page-objects-and-start-using-app-actions/) blog post.
 
 # Other related topics
 
