@@ -10,4 +10,4 @@
 
 [www.cypress.io](https://www.cypress.io/)
 
-[mswjs.io/](https://mswjs.io/)
+[mswjs.io](https://mswjs.io/)
