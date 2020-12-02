@@ -21,7 +21,9 @@ If none of the preferred queries works for you, you can still use `data-testid` 
 
 </details>
 
-Tip: use the [Testing Playground](https://testing-playground.com/) to help debug your HTML for accessibility and to select the best query.
+<table><tr><td>
+💡 Tip: use the [[Testing Playground|https://testing-playground.com/]] to help debug your HTML for accessibility and to select the best query.
+</td></tr></table>
 
 # Cypress support
 Proper accessibility is essential not only for our users but for SEO as well. Here is how to test violations in a Cypress test (using the built-in [cypress-axe plugin](https://www.npmjs.com/package/cypress-axe)):
@@ -34,7 +36,10 @@ Proper accessibility is essential not only for our users but for SEO as well. He
 
 The violations will be shown in the dev console as well as in the terminal logs.
 
-Tip: consider testing the whole page as well as the component where you're doing dynamic changes.
+<table><tr><td>
+💡 Tip: consider testing the whole page as well as the component where you're doing dynamic changes.
+</td></tr></table>
+
 
 # Other related topics
 
