@@ -9,3 +9,5 @@
 [testing-library.com](https://testing-library.com/)
 
 [www.cypress.io](https://www.cypress.io/)
+
+[mswjs.io/](https://mswjs.io/)
