@@ -26,13 +26,16 @@ The Cypress Electron app should open up with the official list of examples. Feel
 Next, open `cypress/support/commands.js` and add the following line:
 
 ```typescript
-import '@testing-library/cypress/add-commands';
+import '@testing-library/cypress/add-commands'
+import 'cypress-axe'
 ```
 
 Finally, open `js/doc-landing/tsconfig.json` and add this line to `compilerOptions`:
-
-`    "types": ["cypress", "@testing-library/cypress"]`
-
+```
+    "jsx": "react",
+    "types": ["cypress",  "@testing-library/cypress", "cypress-axe"],
+    "baseUrl": "./"
+```
 Then, in the same file make sure you have this configured
 ```
   "include": [
@@ -51,7 +54,7 @@ Finally, paste the following content into `cypress.json`:
 ```
 <table><tr><td>
 
-🗒️ Note: these settings are NOT recommended for production applications. We are enabling [[CORS|https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS]] requests on localhost _only_ so that we can pass requests between apps running on different ports. 
+🗒️ Note: disabling `chromeWebSecurity` is NOT recommended for production applications. We are enabling [[CORS|https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS]] requests on localhost _only_ so that we can pass requests between apps running on different ports. 
 </td></tr></table>
 
 Now you're ready to write some tests!
