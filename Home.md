@@ -20,7 +20,8 @@ For [Cypress](https://www.cypress.io/), knowledge of [jQuery](https://jquery.com
 <details>
 <summary>CH App</summary>
 <table><tr><td>
- For our workshop we have implemented a simplified version of our document library that contains several fake documents. The front page features a search box with an autocomplete dropdown that lets you select a document and redirects to a page we call a _Document Landing_. On this page you can see information about document you found such as the school and course it belongs to on the top, a list of related documents on the left and a partially shown document in the middle of the page - if you want to unlock the full version, you will have to sign up for our service.
+
+ For our workshop we have implemented a simplified version of our document library that contains several fake documents. The front page features a search box with an autocomplete dropdown that lets you select a document and redirects to a page we call a _DocumentLanding_. On this page you can see information about document you found such as the school and course it belongs to on the top, a list of related documents on the left and a partially shown document in the middle of the page - if you want to unlock the full version, you will have to sign up for our service.
 </td></tr>
 <tr><td>
 </td></tr>
@@ -68,7 +69,7 @@ TypeScript does have a steep learning curve but it is well worth it as it will e
 
  2. **We will implement an E2E test**. 
 
-This will cover the most important user flow of your app. In our workshop we will create a [[Cypress test|Introduction-to-Cypress]] that visits the frontpage, searches for a document, gets redirected to the _Document Landing_ page and checks out a few related documents.
+This will cover the most important user flow of your app. In our workshop we will create a [[Cypress test|Introduction-to-Cypress]] that visits the frontpage, searches for a document, gets redirected to the _DocumentLanding_ page and checks out a few related documents.
 
  3. **We will write [[more tests|Introduction-to-the-Testing-Library]]** using jest and React Testing Library.
 
