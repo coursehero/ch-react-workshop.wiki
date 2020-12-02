@@ -58,7 +58,6 @@ Finally, paste the following content into `cypress.json`:
 ```json
 {
   "baseUrl": "http://localhost:5005",
-  "backendBaseUrl": "http://localhost:3000",
   "chromeWebSecurity": false
 }
 ```
