@@ -215,6 +215,6 @@ The process for both mocking network requests on the client and writing tests po
 
 
 ## Next steps
-1. [[Test Driven Development|Test-Driven-Development]]
-1. [[Introduction to Testing Library|Introduction-to-the-Testing-Library]]
-1. [[Testing Principles|Testing-Principles]]
+* [[Test Driven Development|Test-Driven-Development]]
+* [[Introduction to Testing Library|Introduction-to-the-Testing-Library]]
+* [[Testing Principles|Testing-Principles]]
