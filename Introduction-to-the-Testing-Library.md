@@ -133,12 +133,14 @@ test('loads greetings on click', () => {
   fireEvent.click(loadButton)
 })
 ```
+Note: while you can always use the basic mocking or stubbing functionality provided by jest, we recommend a more sophisticated approach to mocking described in our [[Guide to Mocking|Comprehensive-guide-to-mocking]].
+
 
 # Other related topics
-* learn the differences between the [DOM](https://testing-library.com/docs/dom-testing-library/intro), [React](https://testing-library.com/docs/react-testing-library/intro) and [Cypress Testing Library](https://testing-library.com/docs/cypress-testing-library/intro)
-* see a more complete [example from the RTL documentation](https://testing-library.com/docs/react-testing-library/example-intro)
-* learn [which query to use](https://testing-library.com/docs/guide-which-query)
-* avoid the [most common mistakes with RTL](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library)
+* Learn the differences between the [DOM](https://testing-library.com/docs/dom-testing-library/intro), [React](https://testing-library.com/docs/react-testing-library/intro) and [Cypress Testing Library](https://testing-library.com/docs/cypress-testing-library/intro)
+* See a more complete [example from the RTL documentation](https://testing-library.com/docs/react-testing-library/example-intro)
+* Learn [which query to use](https://testing-library.com/docs/guide-which-query)
+* Avoid the [most common mistakes with RTL](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library)
 
 ## Next steps
 * [[Introduction to Accessibility|Accessibility-Testing]]
