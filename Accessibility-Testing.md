@@ -31,10 +31,10 @@ Proper accessibility is essential not only for our users but for SEO as well. He
 ```typescript
     cy.visit(...)
     cy.injectAxe()
-    cy.checkA11y()
+    cy.checkA11y() // or: cy.checkA11y(undefined, undefined, undefined, true) to temporarily skip failures
 ```
 
-The violations will be shown in the dev console as well as in the terminal logs.
+The violations will be shown in the dev console as well as in the terminal logs (follow the [[guide|https://www.npmjs.com/package/cypress-axe]] to set this up).
 
 <table><tr><td>
 💡 Tip: consider testing the whole page as well as the component where you're doing dynamic changes.
