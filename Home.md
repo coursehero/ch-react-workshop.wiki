@@ -50,7 +50,7 @@ Some of the technologies we will use are Testing Library (DOM, React and Cypress
 
 <details>
 <summary>
-There are different schools of thought. Recommended reading.
+There are different schools of thought. Here is some recommended reading.
 </summary>
 
 <table><tr><td>
