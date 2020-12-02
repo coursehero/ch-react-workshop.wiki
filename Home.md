@@ -37,10 +37,10 @@ From a technical standpoint this website is a mix of legacy and modern technolog
 <details>
 <summary>Learning outcomes</summary>
 <table><tr><td>
-
+<br>
 Our goal for this workshop is to take this legacy website that often breaks in production and to add tests to it.
 
-Specifically, we will cover topics such as accessibility, Testing Library and Cypress.
+Some of the technologies we will use are Testing Library (DOM, React and Cypress Testing Library), Cypress, TypeScript, msw and aXe. 
 </td></tr></table>
 
 </details>
