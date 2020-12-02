@@ -39,6 +39,8 @@ From a technical standpoint this website is a mix of legacy and modern technolog
 <table><tr><td>
 
 Our goal for this workshop is to take this legacy website that often breaks in production and to add tests to it.
+
+Specifically, we will cover topics such as accessibility, Testing Library and Cypress.
 </td></tr></table>
 
 </details>
