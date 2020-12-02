@@ -12,6 +12,7 @@ For [Cypress](https://www.cypress.io/), knowledge of [jQuery](https://jquery.com
 <summary>What is Course Hero?</summary>
 
 <table><tr><td>
+<br>
 
 [Course Hero](http://coursehero.com) (CH) is a crowdsourced learning platform that contains class notes, study guides, practice problems, user submitted questions with answers from our tutors and original materials uploaded by educators. Users can either buy a subscription or upload their original documents to receive unlocks that can be used to download full CH documents. 
 </td></tr></table>
@@ -20,7 +21,6 @@ For [Cypress](https://www.cypress.io/), knowledge of [jQuery](https://jquery.com
 <details>
 <summary>CH App</summary>
 <table><tr><td>
-
  For our workshop we have implemented a simplified version of our document library that contains several fake documents. The front page features a search box with an autocomplete dropdown that lets you select a document and redirects to a page we call a _DocumentLanding_. On this page you can see information about document you found such as the school and course it belongs to on the top, a list of related documents on the left and a partially shown document in the middle of the page - if you want to unlock the full version, you will have to sign up for our service.
 </td></tr>
 <tr><td>
@@ -48,6 +48,7 @@ There are different schools of thought. Recommended reading.
 </summary>
 
 <table><tr><td>
+<br>
 
 * [Testing pyramid](https://www.browserstack.com/guide/testing-pyramid-for-test-automation)
 * [Testing trophy](https://kentcdodds.com/blog/write-tests)
@@ -62,6 +63,7 @@ Let's focus on the things that provide best return on investment. Here are the s
 </summary>
 
 <table><tr><td>
+<br>
 
  1. **We will turn on [[static analysis|Static-Analysis]]**: ESLint + Prettier + TypeScript
 
