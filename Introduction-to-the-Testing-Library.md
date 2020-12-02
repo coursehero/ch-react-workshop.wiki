@@ -133,8 +133,10 @@ test('loads greetings on click', () => {
   fireEvent.click(loadButton)
 })
 ```
-Note: while you can always use the basic mocking or stubbing functionality provided by jest, we recommend a more sophisticated approach to mocking described in our [[Guide to Mocking|Comprehensive-guide-to-mocking]].
 
+<table><tr><td>
+💡 Tip: while you can always use the basic mocking or stubbing functionality provided by jest, we recommend a more sophisticated approach to mocking described in our [[Guide to Mocking|Comprehensive-guide-to-mocking]].
+</td></tr></table>
 
 # Other related topics
 * Learn the differences between the [DOM](https://testing-library.com/docs/dom-testing-library/intro), [React](https://testing-library.com/docs/react-testing-library/intro) and [Cypress Testing Library](https://testing-library.com/docs/cypress-testing-library/intro)
