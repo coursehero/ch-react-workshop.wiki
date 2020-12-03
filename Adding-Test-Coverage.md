@@ -18,7 +18,7 @@ In your terminal window start the Express server with `./server.sh`. Open anothe
 
 If everything is set up correctly, a browser window should open up with a _Document Landing_ page (http://localhost:3000/APP).
 
-# Installing dependencies
+## Installing dependencies
 
 Let's install Cypress, Cypress Testing Library and aXe:
 
@@ -34,7 +34,7 @@ npx cypress open
 
 The Cypress Electron app should open up with the official list of examples. Feel free to run and study them on your own.
 
-# Configuration
+## Configuration
 Next, open `cypress/support/commands.js` and add the following line:
 
 ```typescript
