@@ -40,7 +40,7 @@ A common practice is to define a section in `package.json` such as this:
 }
 ```
 
-This allows you to use commands such as `yarn run test`. See the scripts section in the official documentation for
+This allows you to use commands such as `npm run test`. See the scripts section in the official documentation for
 [package.json](https://docs.npmjs.com/creating-a-package-json-file).
 
 
