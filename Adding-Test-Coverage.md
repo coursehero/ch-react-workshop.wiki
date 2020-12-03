@@ -18,7 +18,6 @@ In your terminal window start the Express server with `./server.sh`. Open anothe
 
 If everything is set up correctly, a browser window should open up with a _Document Landing_ page (http://localhost:3000/APP).
 
-## We will follow the rest of the instructions below DURING the workshop
 # Installing dependencies
 
 Let's install Cypress, Cypress Testing Library and aXe:
