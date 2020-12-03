@@ -14,7 +14,7 @@ Clone the git repo https://github.com/coursehero/ch-react-workshop and follow th
 
 The recommended IDE is Visual Studio Code but you can use any IDE or editor you like.
 
-In your terminal window start the Python server with `./server.sh`. Open another terminal and start the React development server with `./client.sh`. This will also install any necessary local prerequisites.
+In your terminal window start the Express server with `./server.sh`. Open another terminal and start the React development server with `./client.sh`. This will also install any necessary local prerequisites. (If you're using Windows you may need to copy and paste the contents of these two files into your terminal window).
 
 If everything is set up correctly, a browser window should open up with a _Document Landing_ page (http://localhost:3000/APP).
 
