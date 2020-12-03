@@ -1,8 +1,9 @@
 <table><tr><td>
 
 - [Preparation](#preparation)
-- [Installing dependencies](#installing-dependencies)
-- [Configuration](#configuration)
+  * [Do this BEFORE the workshop](#do-this-before-the-workshop)
+  * [Installing dependencies](#installing-dependencies)
+  * [Configuration](#configuration)
 - [Sample data for mocking](#sample-data-for-mocking)
 - [Next steps](#next-steps)
 </td></tr></table>
