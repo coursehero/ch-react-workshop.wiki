@@ -31,7 +31,7 @@ For [Cypress](https://www.cypress.io/), knowledge of [jQuery](https://jquery.com
 </td></tr>
 <tr><td>
 
-From a technical standpoint this website is a mix of legacy and modern technologies, resembling the non-ideal situation of most codebases that have been around for a while. On the backend we have a Python/Flask server responsible for the few endpoints our frontend needs (`/search` and `/docInfo`). The only page that the backend renders is the _FrontPage_ with the search box that uses a mix of static HTML and jQuery. The frontend uses React and TypeScript. The only page we have implemented for this workshop is the _DocumentLanding_ page responsible for rendering a blurred document and navigating users to a paid section.
+From a technical standpoint this website is a mix of legacy and modern technologies, resembling the non-ideal situation of most codebases that have been around for a while. On the backend we have a legacy Node/Express (alternatively also a Python/Flask) server responsible for the few endpoints our frontend needs (`/search` and `/docInfo`). The only page that the backend renders is the _FrontPage_ with the search box that uses a mix of static HTML and jQuery. The frontend uses React and TypeScript. The only page we have implemented for this workshop is the _DocumentLanding_ page responsible for rendering a blurred document and navigating users to a paid section.
 </td></tr></table>
 </details>
 
