@@ -58,7 +58,7 @@ Example: create a constant with CTA text to be shared w/the component and tests.
 ### After writing tests
 * Are there any accessibility violations?
 * Have you considered different breakpoints/viewports?
-* Have you checked test coverages? For small tests run yarn run test:coverage. Coverage for medium tests is WIP.
+* Have you checked test coverages? For small tests run `npx jest --coverage`
 * Does the automated test match the manual testing plan? What is missing?
 
 
