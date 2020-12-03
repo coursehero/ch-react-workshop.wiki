@@ -64,6 +64,7 @@ Finally, paste the following content into `cypress.json`:
 }
 ```
 <table><tr><td>
+
 ⚠️ Warning: disabling `chromeWebSecurity` is NOT recommended for production applications. We are enabling [[CORS|https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS]] requests on localhost _only_ so that we can pass requests between apps running on different ports. 
 </td></tr></table>
 
