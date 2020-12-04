@@ -213,6 +213,8 @@ The process for both mocking network requests on the client and writing tests po
 
 * If you want to test your components with Jest/RTL, just write your tests! If your Initial Request Handlers cover the cases you care about, there’s nothing else for you to do! But if you need to get specific, you can always define your own Runtime Request Handlers on a per-test-case basis.
 
+## Other related topics
+* [[msw and Cypress|https://blog.sapegin.me/all/react-testing-4-cypress/]]
 
 ## Next steps
 * [[Test Driven Development|Test-Driven-Development]]
