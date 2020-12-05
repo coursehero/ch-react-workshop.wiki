@@ -55,6 +55,10 @@
 
 Example: create a constant with CTA text to be shared w/the component and tests. Then use `.findBy*` or `.queryBy*` to find the CTA or item you need.
 
+<table><tr><td>
+💡 Tip: use the [[Testing Playground|https://testing-playground.com/]] to help debug your HTML for accessibility and to select the best query.
+</td></tr></table>
+
 ### After writing tests
 * Are there any accessibility violations?
 * Have you considered different breakpoints/viewports?
