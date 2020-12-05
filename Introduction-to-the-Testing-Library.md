@@ -26,6 +26,11 @@ The Testing Library comes in many flavors. The following three are relevant for 
 ## DOM Testing Library
 
 * provides utilities for querying the DOM the same way a user would: `getBy*`, `getAllBy*`, `queryBy*`, `queryAllBy*`, `findBy*`, `findAllBy*`
+
+<table><tr><td>
+💡 Tip: use the [[Testing Playground|https://testing-playground.com/]] to help debug your HTML for accessibility and to select the best query.
+</td></tr></table>
+
 ## React Testing Library
 * adds API on top of DOM Testing Library: `render`, `cleanup`, `act`
 
