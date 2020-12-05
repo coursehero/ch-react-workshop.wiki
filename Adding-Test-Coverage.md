@@ -19,45 +19,24 @@ In your terminal window start the Express server with `./server.sh`. Open anothe
 
 If everything is set up correctly, a browser window should open up with a _Document Landing_ page (http://localhost:3000/APP).
 
-## Installing dependencies
+## Running Cypress
 
-Let's install Cypress, Cypress Testing Library and aXe:
+Let's start the Cypress app:
 
 ```shell
 cd js/doc-landing
-npm install -D cypress@6.0.1 @testing-library/cypress@7.0.2 cypress-axe@0.12.0
 npx cypress open
 ```
 
+Version 6.1 of the app should open up with the official list of examples. Feel free to run and study them on your own.
+
 <table><tr><td>
-💡 Tip: We recommend installing specific versions to make sure your CI doesn't break when package maintainers release new and incompatible versions.
+🗒️ Note: We recommend installing specific versions to make sure your CI doesn't break when package maintainers release new and incompatible versions.
 </td></tr></table>
 
-The Cypress Electron app should open up with the official list of examples. Feel free to run and study them on your own.
+### cypress.json
 
-## Configuration
-Next, open `cypress/support/commands.js` and add the following line:
-
-```typescript
-import '@testing-library/cypress/add-commands'
-import 'cypress-axe'
-```
-
-Finally, open `js/doc-landing/tsconfig.json` and add this line to `compilerOptions`:
-```
-    "jsx": "react",
-    "types": ["cypress",  "@testing-library/cypress", "cypress-axe"],
-    "baseUrl": "./"
-```
-Then, in the same file make sure you have this configured
-```
-  "include": [
-    "src",
-    "**/*.ts"
-  ]
-```
-
-Finally, paste the following content into `cypress.json`:
+`cypress.json` is the main configuration for Cypress. Note the two important lines:
 ```json
 {
   "baseUrl": "http://localhost:5005",
@@ -69,7 +48,6 @@ Finally, paste the following content into `cypress.json`:
 ⚠️ Warning: disabling `chromeWebSecurity` is NOT recommended for production applications. We are enabling [[CORS|https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS]] requests on localhost _only_ so that we can pass requests between apps running on different ports. 
 </td></tr></table>
 
-Now you're ready to write some tests!
 
 # Sample data for mocking
 
