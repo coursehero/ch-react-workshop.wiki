@@ -2,8 +2,8 @@
 
 - [Preparation](#preparation)
   * [Do this BEFORE the workshop](#do-this-before-the-workshop)
-  * [Installing dependencies](#installing-dependencies)
-  * [Configuration](#configuration)
+  * [Running Cypress](#running-cypress)
+    + [cypress.json](#cypressjson)
 - [Sample data for mocking](#sample-data-for-mocking)
 - [Next steps](#next-steps)
 </td></tr></table>
@@ -65,7 +65,7 @@ Version 6.1 of the app should open up with the official list of examples. Feel f
 
 <details>
 <summary>
-<b>/doc-info</b>
+<b>/docInfo</b>
 </summary>
 
 ```typescript
