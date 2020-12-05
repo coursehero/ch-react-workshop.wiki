@@ -65,7 +65,7 @@ Version 6.1 of the app should open up with the official list of examples. Feel f
 
 <details>
 <summary>
-<b>/docInfo</b>
+<b>/doc-info</b>
 </summary>
 
 ```typescript
