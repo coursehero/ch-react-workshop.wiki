@@ -25,13 +25,13 @@ Let's start the Cypress app:
 
 ```shell
 cd js/doc-landing
-npx cypress open
+npm run cypress # or: npx cypress open
 ```
 
 Version 6.1 of the app should open up with the official list of examples. Feel free to run and study them on your own.
 
 <table><tr><td>
-🗒️ Note: We recommend installing specific versions to make sure your CI doesn't break when package maintainers release new and incompatible versions.
+🗒️ Note: We recommend installing specific versions of npm packages to make sure your CI doesn't break when package maintainers release new and incompatible versions.
 </td></tr></table>
 
 ### cypress.json
