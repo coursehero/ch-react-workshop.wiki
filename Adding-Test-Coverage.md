@@ -4,7 +4,9 @@
   * [Do this BEFORE the workshop](#do-this-before-the-workshop)
   * [Running Cypress](#running-cypress)
     + [cypress.json](#cypressjson)
-- [Sample data for mocking](#sample-data-for-mocking)
+- [Endpoints](#endpoints)
+  * [GET `/search/`](#get---search--)
+  * [GET `/doc_info/`](#get---doc-info--)
 - [Next steps](#next-steps)
 </td></tr></table>
 
@@ -17,18 +19,18 @@ The recommended IDE is Visual Studio Code but you can use any IDE or editor you 
 
 In your terminal window start the Express server with `./server.sh`. Open another terminal and start the React development server with `./client.sh`. This will also install any necessary local prerequisites. (If you're using Windows you may need to copy and paste the contents of these two files into your terminal window).
 
-If everything is set up correctly, a browser window should open up with a _Document Landing_ page (http://localhost:3000/APP). Now you're ready to write some tests!
+If everything is set up correctly, a browser window should open up with a _Document Landing_ page (http://localhost:3000/APP). Now you're ready to write some tests! Head on to `js/doc-landing/cypress/integration/coursehero.spec.ts` to get started.
 
 ## Running Cypress
 
-Let's start the Cypress app:
+Let's open the Cypress app:
 
 ```shell
 cd js/doc-landing
 npm run cypress # or: npx cypress open
 ```
 
-Version 6.1 of the app should open up with the official list of examples. Feel free to run and study them on your own.
+Version 6.1 of the app should start up with the official list of examples. Feel free to run and study them on your own.
 
 <table><tr><td>
 🗒️ Note: We recommend installing specific versions of npm packages to make sure your CI doesn't break when package maintainers release new and incompatible versions.
@@ -49,10 +51,44 @@ Version 6.1 of the app should open up with the official list of examples. Feel f
 </td></tr></table>
 
 
-# Sample data for mocking
+# Endpoints
+
+The Node.js/Express app (or alternatively the Python/Flask) app provides us with two endpoints.
+
+## GET `/search/`
+
+This is used by the _FrontPage_ to populate the autocomplete search input.
+
+<b>Parameter:</b> `term`
+
+<b>Example:</b> `curl http://localhost:5005/search?term=a`
 
 <details>
-<summary><b>/search</b>
+<summary><b>Response</b></summary>
+
+
+```javascript
+[{
+    "value": "APP",
+    "label": "Advanced Python Programming"
+}, {
+    "value": "FAM",
+    "label": "Foundations of Mathematics"
+}, {
+    "value": "HOW",
+    "label": "How to conduct an effective research"
+}, {
+    "value": "SOCW",
+    "label": "Social work licensing"
+}, {
+    "value": "AMER",
+    "label": "America in the world"
+}]
+```
+</details>
+
+<details>
+<summary><b>Sample data for mocking</b>
 </summary>
 
 ```typescript
@@ -63,9 +99,33 @@ Version 6.1 of the app should open up with the official list of examples. Feel f
 ```
 </details>
 
+
+## GET `/doc_info/`
+
+Used by the _DocumentLanding_ page to display information about a document.
+
+<b>Parameter:</b> `docName`
+
+<b>Example:</b> `curl http://localhost:5005/doc_info?docName=APP`
+
 <details>
-<summary>
-<b>/docInfo</b>
+<summary><b>Response</b></summary>
+
+```javascript
+{
+  "name": "Advanced Python Programming",
+  "school": "MIT",
+  "department": "CS",
+  "text": "Sed malesuada enim eu elit pretium, eu scelerisque est suscipit. Nunc finibus egestas pulvinar. Praesent et diam nisl. Sed sodales mattis neque, ac egestas nunc placerat vitae. Vestibulum scelerisque enim eu luctus viverra. In in lectus vulputate, semper est nec, lobortis dolor. Fusce sed placerat massa, vulputate tristique nisi. Nullam in justo lacus. Duis posuere porttitor tincidunt. Ut vel sollicitudin leo. Etiam ultricies dolor eu sodales pharetra. Aliquam erat volutpat. In ultrices, libero vel hendrerit egestas, diam magna laoreet massa, ut fermentum nibh ex hendrerit elit. Quisque aliquet pellentesque ipsum, ac congue erat fermentum et. Aliquam nunc ex, tempus sed magna pulvinar, blandit viverra mi. Curabitur sollicitudin justo sem, eu venenatis purus pulvinar vestibulum.",
+  "related": [
+    "FAM"
+  ]
+}
+```
+</details>
+
+<details>
+<summary><b>Sample data for mocking</b>
 </summary>
 
 ```typescript
