@@ -65,21 +65,21 @@ There are different schools of thought. Here is some recommended reading.
 
 <details>
 <summary>
-Let's focus on the things that provide best return on investment. Here are the steps we will take to add test coverage to our project.
+Let's focus on the things that provide best return on investment. Here are the steps we recommend to add test coverage to a project.
 </summary>
 
 <table><tr><td>
 <br>
 
- 1. **We will turn on [[static analysis|Static-Analysis]]**: ESLint + Prettier + TypeScript
+ 1. **Turn on [[static analysis|Static-Analysis]]**: ESLint + Prettier + TypeScript
 
-TypeScript does have a steep learning curve but it is well worth it as it will eliminate an entire category of bugs.
+TypeScript does have a steep learning curve but it is well worth it as it will eliminate an entire category of bugs. The conversion to TypeScript doesn't have to happen overnight. You can convert your project little by little.
 
- 2. **We will implement an E2E test**. 
+ 2. **Implement an E2E test**. 
 
 This will cover the most important user flow of your app. In our workshop we will create a [[Cypress test|Introduction-to-Cypress]] that visits the frontpage, searches for a document, gets redirected to the _DocumentLanding_ page and checks out a few related documents.
 
- 3. **We will write [[more tests|Introduction-to-the-Testing-Library]]** using jest and React Testing Library.
+ 3. **Write [[more tests|Introduction-to-the-Testing-Library]]** using jest and React Testing Library.
 
 Additionally, we will consider other topics such as accessibility, mocking, test driven development and so on.
 </td></tr></table>
