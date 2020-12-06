@@ -2,7 +2,7 @@
 > 🔥 Oh no! Our website is broken again! 🔥
 >
  
-We wanted more confidence that our software is reliable. Come to our workshop to learn how we added test coverage to the legacy as well as modern parts of our website.
+We wanted confidence that our software is reliable. Come to our workshop to learn how we added test coverage to the legacy as well as modern parts of our website.
 
 # Prerequisites
 [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5), modern [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript). No experience with testing required. Knowledge of [TypeScript](https://www.typescriptlang.org/) welcome but optional.
