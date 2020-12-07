@@ -73,7 +73,9 @@ Let's focus on the things that provide best return on investment. Here are the s
 
  1. **Turn on [[static analysis|Static-Analysis]]**: ESLint + Prettier + TypeScript
 
-TypeScript does have a steep learning curve but it is well worth it as it will eliminate an entire category of bugs. The conversion to TypeScript doesn't have to happen overnight. You can convert your project little by little: read how we did [[Incremental migration at Course Hero|https://kevinwil.de/incremental-migration/]].
+TypeScript does have a steep learning curve but it is well worth it as it will eliminate an entire category of bugs.
+
+The conversion to TypeScript doesn't have to happen overnight. You can convert your project little by little: read how we did [[Incremental migration at Course Hero|https://kevinwil.de/incremental-migration/]].
 
 
  2. **Implement an E2E test**. 
