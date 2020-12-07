@@ -41,39 +41,32 @@ The Testing Library comes in many flavors. The following three are relevant for 
 Let's assume you want to test the following React component:
 
 ```javascript
-import React from 'react'
+import * as React from 'react'
 
-function FavoriteNumber({min = 1, max = 9}) {
-  const [number, setNumber] = React.useState(0)
-  const [numberEntered, setNumberEntered] = React.useState(false)
-  function handleChange(event) {
-    setNumber(Number(event.target.value))
-    setNumberEntered(true)
-  }
-  const isValid = !numberEntered || (number >= min && number <= max)
+const USERS = [
+ { name: 'User 1', city: 'Tokyo' },
+ { name: 'User 2', city: 'Prague' },
+]
+
+export const Users = () => {
   return (
-    <div>
-      <label htmlFor="favorite-number">Favorite Number</label>
-      <input
-        id="favorite-number"
-        type="number"
-        value={number}
-        onChange={handleChange}
-      />
-      {isValid ? null : <div role="alert">The number is invalid</div>}
-    </div>
+    <ul>
+      {USERS.map(({ name, city }: any) => (
+        <li key={name}>
+          {name} - {city}
+        </li>
+      ))}
+    </ul>
   )
 }
-
-export {FavoriteNumber}
 ```
 
 Here is what it would render:
 ```html
-  <div>
-    <label for="favorite-number">Favorite Number</label>
-    <input id="favorite-number" type="number" value="0">
-  </div>
+  <ul>
+    <li>User 1 - Tokyo</li>
+    <li>User 2 - Prague</li>
+  </ul>
 ```
 
 # Thinking about testing
@@ -83,41 +76,26 @@ Here is what it would render:
 <summary>Try to write the test yourself!</summary>
 
 ```typescript
-import React from 'react'
-import {render} from '@testing-library/react'
-import {FavoriteNumber} from '../favorite-number'
+import * as React from 'react'
+import { render } from '@testing-library/react'
+import { Users } from './Users'
 
-test('renders a number input with a label "Favorite Number"', () => {
-  const {getByLabelText} = render(<FavoriteNumber />)
-  const input = getByLabelText(/favorite number/i)
-  expect(input).toHaveAttribute('type', 'number')
+test('Renders a list with the correct number of users', () => {
+  const { getByRole } = render(<Users />)
+  const usersList = getByRole('list')
+
+  expect(usersList.children).toHaveLength(2)
 })
-```
-
-To test the dynamic behavior you can use `fireEvent`:
-```typescript
-  import {render, fireEvent} from '@testing-library/react'
-
-  ...
-  fireEvent.change(input, {target: {value: '10'}}) 
-  expect(getByRole('alert')).toHaveTextContent(/the number is invalid/i)
-```
-
-Or consider using the newer [`@testing-library/user-event`](https://github.com/testing-library/user-event) library:
-```typescript
-import * as userEvent from '@testing-library/user-event'
-...
-userEvent.type(input, 'hello world')
 ```
 
 Check for accessibility violations:
 
 ```javascript
-import {axe, toHaveNoViolations} from 'jest-axe'
+import { axe, toHaveNoViolations } from 'jest-axe'
 import 'jest-axe/extend-expect'
 
 ...
-const {container} = render(<FavoriteNumber />)
+const { container } = render(<Users />)
 const results = await axe(container)
 expect(results).toHaveNoViolations() // or expect(results.violations).toHaveLength(0)
 ```
