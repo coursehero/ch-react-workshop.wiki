@@ -75,14 +75,26 @@ Let's focus on the things that provide best return on investment. Here are the s
 
 TypeScript does have a steep learning curve but it is well worth it as it will eliminate an entire category of bugs.
 
-The conversion to TypeScript doesn't have to happen overnight. You can convert your project little by little: read how we did [[Incremental migration at Course Hero|https://kevinwil.de/incremental-migration/]].
+RTL tests are amazingly fast so you can run them automatically on every `git push`.
+
+<table><tr><td>
+💡 Tip: The conversion to TypeScript doesn't have to happen overnight. You can convert your project little by little: read how we did [[Incremental migration at Course Hero|https://kevinwil.de/incremental-migration/]].
+</td></tr></table>
 
 
  2. **Implement an E2E test**. 
 
 This will cover the most important user flow of your app. In our workshop we will create a [[Cypress test|Introduction-to-Cypress]] that visits the frontpage, searches for a document, gets redirected to the _DocumentLanding_ page and checks out a few related documents.
 
- 3. **Write [[more tests|Introduction-to-the-Testing-Library]]** using jest and React Testing Library.
+<table><tr><td>
+💡 Tip: You can use Cypress regardless of the framework or library you are using.
+</td></tr></table>
+
+ 3. **Write [[more tests|Introduction-to-the-Testing-Library]]** using jest and React Testing Library (RTL).
+
+<table><tr><td>
+💡 Tip: RTL tests are amazingly fast so you can run them automatically on every `git push`.
+</td></tr></table>
 
 Additionally, we will consider other topics such as accessibility, mocking, test driven development and so on.
 </td></tr></table>
