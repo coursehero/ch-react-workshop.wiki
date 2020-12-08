@@ -78,7 +78,9 @@ TypeScript does have a steep learning curve but it is well worth it as it will e
 RTL tests are amazingly fast so you can run them automatically on every `git push`.
 
 <table><tr><td>
-💡 Tip: The conversion to TypeScript doesn't have to happen overnight. You can convert your project little by little: read how we did [[Incremental migration at Course Hero|https://kevinwil.de/incremental-migration/]].
+💡 Tip: The conversion to TypeScript doesn't have to happen overnight. 
+<br><br>
+You can convert your project little by little: read how we did [[Incremental migration at Course Hero|https://kevinwil.de/incremental-migration/]].
 </td></tr></table>
 
 
