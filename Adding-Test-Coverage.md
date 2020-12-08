@@ -1,5 +1,6 @@
 <table><tr><td>
 
+- [Workshop format](#workshop-format)
 - [Preparation](#preparation)
   * [Do this BEFORE the workshop](#do-this-before-the-workshop)
   * [Running Cypress](#running-cypress)
@@ -7,9 +8,15 @@
 - [Endpoints](#endpoints)
   * [GET `/search/`](#get---search--)
   * [GET `/doc_info/`](#get---doc-info--)
-- [Workshop format](#workshop-format)
 - [Checkpoints & spoilers](#checkpoints---spoilers)
 - [Next steps](#next-steps)</td></tr></table>
+
+
+# Workshop format
+* ~ 10 minutes: Overview of the workshop
+* ~ 10 minutes: Testing principles 
+* ~ 30 minutes: Introduction to E2E testing with Cypress
+* ~ 40 minutes: Introduction to RTL and mocking with msw
 
 # Preparation 
 
@@ -141,12 +148,6 @@ Used by the _DocumentLanding_ page to display information about a document.
 ```
 </details>
 
-
-# Workshop format
-* ~ 10 minutes: Overview of the workshop
-* ~ 10 minutes: Testing principles 
-* ~ 30 minutes: Introduction to E2E testing with Cypress
-* ~ 40 minutes: Introduction to RTL and mocking with msw
 
 # Checkpoints & spoilers
 * Start on the main branch: https://github.com/coursehero/ch-react-workshop
