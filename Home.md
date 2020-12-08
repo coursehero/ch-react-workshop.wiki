@@ -75,7 +75,7 @@ Let's focus on the things that provide best return on investment. Here are the s
 
 TypeScript does have a steep learning curve but it is well worth it as it will eliminate an entire category of bugs.
 
-RTL tests are amazingly fast so you can run them automatically on every `git push`.
+RTL tests are amazingly fast so you can run them automatically on every git push.
 
 <table><tr><td>
 💡 Tip: The conversion to TypeScript doesn't have to happen overnight. 
