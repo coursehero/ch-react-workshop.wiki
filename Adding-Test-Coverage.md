@@ -9,8 +9,8 @@
   * [GET `/search/`](#get---search--)
   * [GET `/doc_info/`](#get---doc-info--)
 - [Checkpoints & spoilers](#checkpoints---spoilers)
-- [Next steps](#next-steps)</td></tr></table>
-
+- [Next steps](#next-steps)
+</td></tr></table>
 
 # Workshop format
 * ~ 10 minutes: Overview of the workshop
