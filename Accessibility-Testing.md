@@ -33,9 +33,7 @@ If none of the preferred queries works for you, you can still use `data-testid` 
 </td></tr></table>
 
 # Cypress support
-Proper accessibility is essential not only for our users but for SEO as well. 
-
-To use the cypress-axe plugin, install cypress-axe and axe-core:
+To use the cypress-axe plugin, install `cypress-axe` and `axe-core`:
 
 `npm install --save-dev cypress-axe axe-core`
 
