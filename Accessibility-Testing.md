@@ -2,7 +2,7 @@
 
 Web accessibility allows us to expand the number of users for our apps, helps companies gain trust, and makes apps more useable for everyone. It's also an essential part of every product development, and can be most easily included through integrating accessibility tests into your testing pipeline. Fortunately, Cypress has an official plugin for automated accessibility testing that is easy to set up: [cypress-axe](https://www.npmjs.com/package/cypress-axe), which uses the `axe-core` of Deque Labs. Axe is an accessibility testing engine for websites and HTML-based user interfaces that is both lightweight and fast.
 
-Cypress-axe supports following accessibility standards:
+`Cypress-axe` supports the following accessibility standards:
 * WCAG 2.1
 * WCAG 2.0
 * Section 508
@@ -40,6 +40,10 @@ Proper accessibility is essential not only for our users but for SEO as well. He
     cy.injectAxe()
     cy.checkA11y() // or: cy.checkA11y(undefined, undefined, undefined, true) to temporarily skip failures
 ```
+
+Some additional notes on these commands:
+* `cy.injectAxe()`injects the `axe-core` library into the current page, and needs to be used after `cy.visit` and before `cy.checkA11y`
+* `cy.checkA11y` will run axe against the document at the point in which it is called. This means that you can call it _after_ interacting with the page to uncover issues introduced as a result of rendering in response to user actions.
 
 The violations will be shown in the dev console as well as in the terminal logs (optional: follow this [[guide|https://www.npmjs.com/package/cypress-axe]] to set terminal logs up).
 
