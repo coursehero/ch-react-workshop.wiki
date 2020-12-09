@@ -42,7 +42,7 @@ Proper accessibility is essential not only for our users but for SEO as well. He
 ```
 
 Some additional notes on these commands:
-* `cy.injectAxe()`injects the `axe-core` library into the current page, and needs to be used after `cy.visit` and before `cy.checkA11y`
+* `cy.injectAxe`injects the `axe-core` library into the current page, and needs to be used after `cy.visit` and before `cy.checkA11y`
 * `cy.checkA11y` will run axe against the document at the point in which it is called. This means that you can call it _after_ interacting with the page to uncover issues introduced as a result of rendering in response to user actions.
 
 The violations will be shown in the dev console as well as in the terminal logs (optional: follow this [[guide|https://www.npmjs.com/package/cypress-axe]] to set terminal logs up).
