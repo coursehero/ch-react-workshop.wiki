@@ -1,5 +1,7 @@
 # Testing Library 
 
+Web accessibility allows us to expand the number of users for our apps, helps companies gain trust, and makes apps more useable for everyone. Accessibility is an essential part of every product development, and can be most easily included through integrating accessibility tests into your testing pipeline. Fortunately, Cypress has an official plugin for automated accessibility testing that is easy to set up: `cypress-axe`, which uses the `axe-core` of Deque Labs. Axe is an accessibility testing engine for websites and HTML-based user interfaces that is both lightweight and fast.
+
 There are three variants of the Testing Library that we need to know:
 1. [Dom Testing Library](https://testing-library.com/docs/dom-testing-library/intro)
 1. [React Testing Library (RTL)](https://testing-library.com/docs/react-testing-library/intro)
