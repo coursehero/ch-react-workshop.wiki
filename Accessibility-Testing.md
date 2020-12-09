@@ -33,7 +33,20 @@ If none of the preferred queries works for you, you can still use `data-testid` 
 </td></tr></table>
 
 # Cypress support
-Proper accessibility is essential not only for our users but for SEO as well. Here is how to test violations in a Cypress test (using the  [cypress-axe plugin](https://www.npmjs.com/package/cypress-axe)):
+Proper accessibility is essential not only for our users but for SEO as well. 
+
+To use the cypress-axe plugin, install cypress-axe and axe-core:
+
+`npm install --save-dev cypress-axe axe-core`
+
+Then, add the cypress-axe commands by importing the package into the Cypress/support/index.js file
+
+```
+// Cypress/support/index.js
+import 'cypress-axe'
+```
+
+You're all set up! Here is how to test violations in a Cypress test (using the  [cypress-axe plugin](https://www.npmjs.com/package/cypress-axe)):
 
 ```typescript
     cy.visit(...)
