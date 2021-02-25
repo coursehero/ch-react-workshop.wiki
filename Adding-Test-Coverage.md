@@ -7,7 +7,7 @@
     + [cypress.json](#cypressjson)
 - [Endpoints](#endpoints)
   * [GET `/search/`](#get---search--)
-  * [GET `/doc_info/`](#get---doc-info--)
+  * [GET `/doc-info/`](#get---doc-info--)
 - [Checkpoints & spoilers](#checkpoints---spoilers)
 - [Next steps](#next-steps)
 </td></tr></table>
@@ -108,7 +108,7 @@ This is used by the _FrontPage_ to populate the autocomplete search input.
 </details>
 
 
-## GET `/doc_info/`
+## GET `/doc-info/`
 
 Used by the _DocumentLanding_ page to display information about a document.
 
