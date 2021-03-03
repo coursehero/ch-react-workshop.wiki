@@ -69,7 +69,7 @@ This is used by the _FrontPage_ to populate the autocomplete search input.
 
 <b>Parameter:</b> `term`
 
-<b>Example:</b> `curl http://localhost:5005/search?term=a`
+<b>Example:</b> `curl http://localhost:5003/search?term=a`
 
 <details>
 <summary><b>Response</b></summary>
