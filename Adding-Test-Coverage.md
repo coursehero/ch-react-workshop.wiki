@@ -69,7 +69,7 @@ This is used by the _FrontPage_ to populate the autocomplete search input.
 
 <b>Parameter:</b> `term`
 
-<b>Example:</b> `curl http://localhost:5003/search?term=a`
+<b>Example:</b> `curl http://localhost:5005/search?term=a`
 
 <details>
 <summary><b>Response</b></summary>
@@ -114,7 +114,7 @@ Used by the _DocumentLanding_ page to display information about a document.
 
 <b>Parameter:</b> `docName`
 
-<b>Example:</b> `curl http://localhost:5005/doc_info?docName=APP`
+<b>Example:</b> `curl http://localhost:3000/doc_info?docName=APP`
 
 <details>
 <summary><b>Response</b></summary>
