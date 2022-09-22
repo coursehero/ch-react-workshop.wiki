@@ -66,3 +66,5 @@ For more information about TDD, its pros and cons, here are some articles (with 
 # Next steps
 [["Best Practices"|Testing-Principles]]
 Re-read our best practices ;)
+
+Thanks to Lisa Felten for contributing this article!
